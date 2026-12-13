@@ -2,7 +2,7 @@
 ShopFlow - Script de Monitoramento e DataOps
 Simula checagens de qualidade, alertas e relatório de saúde do pipeline.
 
-Autor: Equipe de Engenharia de Dados - ShopFlow
+Autor: Winicius César — estudo de caso acadêmico (ShopFlow é uma empresa fictícia)
 Módulo: DataOps / Monitoramento (Apache Airflow task simulada)
 """
 
