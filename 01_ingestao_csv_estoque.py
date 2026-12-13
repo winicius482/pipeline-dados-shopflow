@@ -2,7 +2,7 @@
 ShopFlow - Script de Ingestão e Validação de CSV de Estoque
 Simula a etapa de Extract + validação (ETL leve) antes do carregamento no Data Lake.
 
-Autor: Equipe de Engenharia de Dados - ShopFlow
+Autor: Winicius César — estudo de caso acadêmico (ShopFlow é uma empresa fictícia)
 Camada: Bronze (Raw) → Silver (Curado)
 """
 
@@ -127,7 +127,7 @@ print(df_silver[["sku", "produto", "quantidade_estoque", "estoque_critico",
                   "preco_custo", "fornecedor", "_ingestao_ts"]].to_string(index=False))
 
 # Simula escrita no S3 (salva local como JSON particionado)
-output_dir = f"/home/claude/shopflow_pratica/output/estoque/{datetime.now().strftime('%Y/%m/%d')}"
+output_dir = f"output/estoque/{datetime.now().strftime('%Y/%m/%d')}"
 os.makedirs(output_dir, exist_ok=True)
 output_path = f"{output_dir}/estoque_silver.json"
 df_silver.to_json(output_path, orient="records", indent=2, default_handler=str)
