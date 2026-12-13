@@ -2,7 +2,7 @@
 ShopFlow - Script de Transformação SQL + Modelo Dimensional
 Simula as transformações dbt no Amazon Redshift (camada Silver → Gold).
 
-Autor: Equipe de Engenharia de Dados - ShopFlow
+Autor: Winicius César — estudo de caso acadêmico (ShopFlow é uma empresa fictícia)
 Camada: Silver (Staging) → Gold (Data Warehouse - Esquema Estrela)
 """
 
